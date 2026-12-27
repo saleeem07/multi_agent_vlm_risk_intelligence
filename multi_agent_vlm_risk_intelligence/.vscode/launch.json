@@ -1,0 +1,34 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🚗 Launch Streamlit ADAS Cockpit",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": [
+                "run",
+                "${workspaceFolder}/app.py",
+                "--server.port",
+                "8501"
+            ],
+            "jinja": true,
+            "justMyCode": true,
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "🧠 Run Research Experiments (Table III-VI)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_experiments.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "⚡ Train Multimodal Transformer",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/train.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}
