@@ -1,4 +1,9 @@
 # AV-RiskIQ: Multi-Agent Vision-Language AI for Autonomous Transportation Risk Intelligence
+# This is a group research project
+TEAM MEMBER: 
+1. FAHADULLAH SALIM (Group Leader)
+1. NITIN SINGH
+2. JATIN
 
 <p align="center">
   <strong>A research prototype for cooperative perception, autonomous-driving risk assessment, and V2X-assisted safety intelligence.</strong>
@@ -257,6 +262,10 @@ Department of Computer Science and Engineering, Chandigarh University.
 ## Contributing
 
 Contributions, bug reports, and research discussions are welcome. Please open an issue describing the proposed change or the problem you encountered before submitting a major modification.
+Team lead: FAHADULLAH SALIM (+91-9102514209)
+Team member: 
+1. Nitin Singh
+2. Jatin
 
 ## Contact
 
